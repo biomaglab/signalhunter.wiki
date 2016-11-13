@@ -1,4 +1,4 @@
-Signal Hunter was conceived and is maintained by:
+**Signal Hunter** was conceived and is maintained by:
 
 - Victor Hugo Souza (victorhos-at-hotmail.com)  
 - André Peres (peres.asc-at-gmail.com)  
@@ -6,7 +6,7 @@ Signal Hunter was conceived and is maintained by:
 
 Any further question contact us by e-mail.
 
-**Signal Hunter** for electrophysiological signal analysis
+**Signal Hunter** for electrophysiological signal analysis  
 Copyright (C) 2016  Victor Hugo Souza
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
