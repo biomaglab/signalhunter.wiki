@@ -1,4 +1,4 @@
-**Signal Hunter** was conceived and is maintained by:
+**Signal Hunter** was conceived and is mainly developed by:
 
 - Victor Hugo Souza (victorhos-at-hotmail.com)  
 - André Peres (peres.asc-at-gmail.com)  
