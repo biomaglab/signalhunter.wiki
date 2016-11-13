@@ -50,4 +50,14 @@ The **axes_ButtonDownFcn** executes the code if the user clicks the axes. There,
 
 9 - To plot signals, create the file **plot_new_function.m** inside the folder **data**. If your application will allow the user to interact with axes, in order to change any mark, it is interesting to let plot functions as general as possible to be assessed by other functions, not only inside **graph_creation**.
 
-10 - Create a new file inside folder **gui** and named *dialog_detect_new_function.m*.
+10 - Create a new file inside folder **gui** and named *dialog_detect_new_function.m*. This file pops up a dialog with buttons and axes to allow user to manual select the previously calculated marks, such as amplitude and latency. The changes will be updated by executing the **refresh_axes** function inside *graphs_new_function.m* just after the dialog detect call.
+
+11 - Save, Export and Load buttons are created in the *gui/panel_files.m*, which is called after the switch-case process in **callback_open** function inside *gui/figure_processing.m*. For all three cases, they are selected according to the pressed button and automatically forwarded to corresponding file (Save -> *data/data_save.m*; Export -> *data/data_export.m*; Load -> *data/data_load.m*).  
+Inside each file, there will be another switch case sentence that will use the id of "new function" (same used in **callback_open**).  
+Thus, add another case for the new function and also add a function named **save_new_function** or **export_new_function** or **load_new_function** to be called by the switch-case sentence. Inside these functions, write the specific save, export, load functions to your application.
+
+Roughly, this is the pipeline for Signal Hunter. However, it is also a "White board" where you can freely create your own interface and pipeline. However, remember always to comment and organize your code for others to read.
+
+Hope to see your new function!
+
+**Signal Hunter Team**
