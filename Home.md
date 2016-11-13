@@ -11,3 +11,7 @@ Main features consist of:
 Future development may cover processing in frequency domain and spatial processing of array EMG recordings. **Signal Hunter** is constructed under a module-based strategy, where new functions can be easily added by the user (see Add new function page).
 
 ![signalhunter_logo](http://i86.photobucket.com/albums/k100/vhosouza/2016-11-13%201_zpslegdzbeg.png)
+
+![tms_mep_ex1](http://i86.photobucket.com/albums/k100/vhosouza/figura5_zpsywokf8rt.png)
+
+![tms_mep_ex2](http://i86.photobucket.com/albums/k100/vhosouza/2016-11-05%201_zps7fkttrqg.png)
