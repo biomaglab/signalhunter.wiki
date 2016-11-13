@@ -12,6 +12,10 @@ Future development may cover processing in frequency domain and spatial processi
 
 ![signalhunter_logo](http://i86.photobucket.com/albums/k100/vhosouza/2016-11-13%201_zpslegdzbeg.png)
 
+Example of motor potentials evoked with transcranial magnetic Stimulation in multiple sessions:
+
 ![tms_mep_ex1](http://i86.photobucket.com/albums/k100/vhosouza/figura5_zpsywokf8rt.png)
+
+Example of motor potentials evoked with transcranial magnetic Stimulation with full EMG recording and potentials splited into epochs:
 
 ![tms_mep_ex2](http://i86.photobucket.com/albums/k100/vhosouza/2016-11-05%201_zps7fkttrqg.png)
