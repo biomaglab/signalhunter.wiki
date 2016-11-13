@@ -1,4 +1,4 @@
-**Signal Hunter** is na open-source and free software developed using MATLAB 2014 (Mathworks, Natick, USA) for electrophysiological signal analysis. Research groups lack software that allows assisted processing and automatic tools to analyze electroencephalography (EEG) and electromyography (EMG) recordings. Therefore, **Signal Hunter** was created to provide a general graphical environment with basic tools that allow users to easily develop their only functions and interfaces.
+**Signal Hunter** is na open-source and free software developed using MATLAB 2014 (Mathworks, Natick, USA) for electrophysiological signal analysis. Research groups lack software that allows assisted processing and automatic tools to analyze electroencephalography (EEG) and electromyography (EMG) recordings. Therefore, **Signal Hunter** was created to provide a general graphical environment with basic tools that allow users to easily develop their functions and interfaces.
 
 Main features consist of:
 
