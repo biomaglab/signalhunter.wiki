@@ -7,7 +7,7 @@ Example data of Motor Evoked Potentials (MEP) recorded during Transcranial Magne
 1. Download source code of Signal Hunter on GitHub page;  
 2. Open MATLAB and navigate to signalhunter unzipped source code path;  
 3. Run signalhunter.m file by typing: `signalhunter`;
-4. Once the window is open, go to menu **File**, **Open **and click on **Multi channels**;  
+4. Once the window is open, go to menu **File**, **Open** and click on **Multi channels**;  
 5. Select the folder containing the example data downloaded from the link **Mapping** above;
 6. Wait for the plots to be created;
 7. Play with the buttons and click on each graph to change manually the automatic plots of amplitude and latency;
